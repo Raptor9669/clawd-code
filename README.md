@@ -1,31 +1,3 @@
-# Claude Code Source Snapshot for Security Research
-
-> This repository mirrors a **publicly exposed Claude Code source snapshot** that became accessible on **March 31, 2026** through a source map exposure in the npm distribution. It is maintained for **educational, defensive security research, and software supply-chain analysis**.
-> Will start rewriting this in Rust cuz funsies
-
----
-
-## Research Context
-
-This repository is maintained by **Arnesh Banerjee**, a BTech Data Science student, studying:
-
-- software supply-chain exposure and build artifact leaks
-- agentic developer tooling architecture and multi-agent systems
-- AI safety, alignment, and governance
-- defensive analysis of real-world LLM-based CLI systems
-
-This archive is intended to support:
-
-- educational study
-- security research practice
-- architecture review
-- discussion of packaging and release-process failures
-
-Related research writing:
-
-- [*Is legal the same as legitimate: AI reimplementation and the erosion of copyleft*](https://writings.hongminhee.org/2026/03/legal-vs-legitimate/)
-
-The essay is dated **March 9, 2026**, so it should be read as companion analysis that predates the **March 31, 2026** source exposure documented below.
 
 ## Why this archive exists (and what it is not)
 
